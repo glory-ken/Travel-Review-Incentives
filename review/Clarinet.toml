@@ -1,0 +1,11 @@
+[project]
+name = "review"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.travel]
+path = "contracts/travel.clar"
+depends_on = []
